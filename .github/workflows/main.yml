@@ -36,7 +36,6 @@ jobs:
           REACT_APP_MESSAGING_SENDER_ID: ${{ secrets.REACT_APP_MESSAGING_SENDER_ID }}
           REACT_APP_ID: ${{ secrets.REACT_APP_ID }}
         run: |
-          npm ci  # npm install 대신 ci 권장 (더 빠르고 안정적)
+          npm install        # npm ci 대신 install 사용
           npm run build
-          # 전역 설치 대신 npx를 사용하면 호환성 문제가 줄어듭니다.
           npx firebase-tools deploy --token "$FIREBASE_TOKEN"
