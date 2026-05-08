@@ -3,7 +3,7 @@
   "version": "0.2.0",
   "private": true,
   "dependencies": {
-    "axios": "0.30.3",
+    "axios": "0.31.1",
     "dot-env": "0.0.1",
     "firebase": "10.9.0",
     "prop-types": "^15.7.2",
